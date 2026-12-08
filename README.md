@@ -64,10 +64,10 @@ targets: [
 
 ### CocoaPods
 
-CocoaPods is a dependency manager for Cocoa projects. For usage and installation instructions, visit their website. To integrate BoostAI into your Xcode project using CocoaPods, specify it in your Podfile:
+CocoaPods Trunk became read-only on December 2nd 2026, so 1.3.4 is the last version published there. Swift Package Manager is the recommended way to install the SDK. To get newer versions through CocoaPods, point the pod at the Git tag in your Podfile:
 
 ```
-pod 'BoostAI', '~> 1.3.5'
+pod 'BoostAI', :git => 'https://github.com/BoostAI/mobile-sdk-ios.git', :tag => '1.3.5'
 ```
 
 ### Carthage
